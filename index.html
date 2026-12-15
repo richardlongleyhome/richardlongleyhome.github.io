@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richard Longley · Projects built with AI</title>
+<meta name="description" content="Five Windows and web applications built with Claude Code, an AI coding assistant.">
+<style>
+  :root {
+    --bg: #f7f6f3; --card: #ffffff; --ink: #1d1d1f; --muted: #5c5c66; --line: #e3e1dc;
+    --accent: #c2410c; --chip: #f1efe9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16161a; --card: #1f1f25; --ink: #ececf1; --muted: #a2a2ad; --line: #2e2e36;
+            --accent: #fb923c; --chip: #2a2a31; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 22px 72px; }
+  header h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  header .lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 18px; }
+  header p { margin: 0 0 12px; max-width: 68ch; }
+  h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
+       margin: 52px 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+          padding: 22px 24px; margin-bottom: 16px; }
+  .card h3 { margin: 0 0 4px; font-size: 1.25rem; }
+  .card .kind { color: var(--accent); font-size: 0.9rem; font-weight: 600; margin: 0 0 10px; }
+  .card p { margin: 0 0 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .chips li { background: var(--chip); border-radius: 999px; padding: 2px 11px; font-size: 0.85rem; color: var(--muted); }
+  .video { position: relative; aspect-ratio: 16 / 9; margin: 6px 0 16px; border-radius: 10px; overflow: hidden;
+           background: #000; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .shot { display: block; margin: 6px 0 16px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .shot img { display: block; width: 100%; height: auto; }
+  a { color: var(--accent); }
+  .how ol { margin: 0; padding-left: 1.3em; }
+  .how li { margin-bottom: 8px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Richard Longley</h1>
+  <p class="lead">Five working applications, built with an AI coding assistant</p>
+  <p>Each project below started as a written description of what I wanted. I built them with
+     <strong>Claude Code</strong>, an AI coding assistant: I set the requirements, made the design decisions,
+     tested every feature and asked for changes until each tool did what it needed to do.</p>
+  <p>Each one solves a real problem: a website for a band, tidying music and photos, and editing designs for my mother's embroidery machine.</p>
+</header>
+
+<h2>Projects</h2>
+
+<article class="card">
+  <h3>BobSite</h3>
+  <p class="kind">Website · ASP.NET Core</p>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/2SnMGXGSuww" title="BobSite demonstration video"
+            referrerpolicy="strict-origin-when-cross-origin"
+            loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  </div>
+  <p>A website platform for bands. Each band gets its own site with news, gigs, music, a shop link and a game,
+     all edited through an admin area, in several languages. It includes video backgrounds, a page editor
+     and a browser game with a shared leaderboard.</p>
+  <ul class="chips"><li>C#</li><li>.NET 10</li><li>Razor Pages</li><li>Entity Framework Core</li><li>SQL Server</li><li>JavaScript</li></ul>
+</article>
+
+<article class="card">
+  <h3>BobTag</h3>
+  <p class="kind">Windows desktop app</p>
+  <a class="shot" href="images/bobtag.png"><img src="images/bobtag.png" width="1262" height="965" loading="lazy"
+     alt="BobTag showing a 12-track album: the cover art, band and album name, and a grid of track numbers, file names and titles ready to edit."></a>
+  <p>Tidies the tags on a whole album of MP3 files at once: track names, artist, album and cover art. It can look up
+     the details and artwork online from MusicBrainz, then save edited copies or update the originals.</p>
+  <ul class="chips"><li>C#</li><li>ASP.NET Core in a desktop window (WebView2)</li><li>TagLib#</li><li>MusicBrainz API</li></ul>
+</article>
+
+<article class="card">
+  <h3>ImageEdit</h3>
+  <p class="kind">Windows desktop app</p>
+  <a class="shot" href="images/imageedit.png"><img src="images/imageedit.png" width="1918" height="1029" loading="lazy"
+     alt="ImageEdit with a photo of a Japanese castle open, the editing controls on the right and a carousel of photos along the bottom."></a>
+  <p>A photo editor with a picture carousel, adjustments, auto-correction, horizon straightening, text and overlays.
+     It can also stitch several photos into a panorama, with its own fallback stitcher for photos that the standard
+     method can't match.</p>
+  <ul class="chips"><li>C#</li><li>Windows Forms</li><li>OpenCV (OpenCvSharp)</li></ul>
+</article>
+
+<article class="card">
+  <h3>mp4Edit</h3>
+  <p class="kind">Windows desktop app</p>
+  <a class="shot" href="images/mp4edit.png"><img src="images/mp4edit.png" width="1224" height="769" loading="lazy"
+     alt="mp4Edit with live concert footage loaded, a section of the timeline selected for the loop, and loop smoothing and export settings on the right."></a>
+  <p>Turns a video clip into a short, seamlessly looping background video for a website. Pick the section on a
+     timeline, smooth the join with a crossfade, and export a small web-ready file. Made for BobSite's background videos.</p>
+  <ul class="chips"><li>C#</li><li>WPF</li><li>ffmpeg</li></ul>
+</article>
+
+<article class="card">
+  <h3>PesEdit</h3>
+  <p class="kind">Windows desktop app · made on request</p>
+  <a class="shot" href="images/pesedit.png"><img src="images/pesedit.png" width="1362" height="972" loading="lazy"
+     alt="PesEdit showing a stained-glass window embroidery design, with its thread colours listed in sewing order and a palette of Brother thread colours."></a>
+  <p>My mother asked for this when the commercial software she used for her embroidery machine stopped working.
+     PesEdit replaced it for everyday edits of Brother embroidery designs (.pes files): change thread colours,
+     resize, rotate, flip, combine two designs, and save a file the machine can sew.</p>
+  <ul class="chips"><li>C#</li><li>WPF (MVVM)</li><li>Binary file formats</li><li>Unit tests</li></ul>
+</article>
+
+<h2>How I work with AI</h2>
+<div class="card how">
+  <ol>
+    <li><strong>Write the requirements first.</strong> Each project has a requirements document that records what was
+        asked for, what was agreed and why.</li>
+    <li><strong>Build in phases.</strong> Small, working steps, each tested on the real thing before the next one starts.</li>
+    <li><strong>Stay in charge of the decisions.</strong> The AI writes the code and explains the options; I choose,
+        test and send it back when something isn't right.</li>
+    <li><strong>Keep it safe.</strong> Version control for every change, security checks before anything goes live, and no
+        passwords or personal details in the code.</li>
+  </ol>
+</div>
+
+<footer>
+  More of my work: <a href="https://github.com/richardlongleyhome">github.com/richardlongleyhome</a>
+</footer>
+
+</main>
+</body>
+</html>
