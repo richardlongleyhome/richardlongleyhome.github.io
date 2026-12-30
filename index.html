@@ -81,9 +81,10 @@
   </div>
   <a class="shot" href="images/sonartest.png"><img src="images/sonartest.png" width="1919" height="1029" loading="lazy"
      alt="Sonar Tracker's radar display: the real ship's track in green with the estimated track in dashed orange close beside it, the submarine's track in blue, and the results on the right."></a>
-  <p>Works out where a ship is, and where it's heading, using only the direction its sound comes from, as a submarine
-     would. It tests itself on thousands of simulated encounters and says how confident it is in each answer. You can
-     play back each one on a radar display, or draw up your own.</p>
+  <p>Estimates a ship's position, course and speed from a submarine, using sonar alone. Sonar gives only the ship's
+     direction, and never quite accurately, so the app tries many possible tracks and picks the one that best explains
+     the readings as the submarine moves. It has been tested on thousands of simulated encounters, and says how
+     confident it is in each answer. You can play back each one on a radar display, or create your own.</p>
   <ul class="chips"><li>C#</li><li>.NET 11</li><li>WPF</li><li>Simulation</li><li>Statistical estimation</li><li>Unit tests</li></ul>
   <p class="code"><a href="https://github.com/richardlongleyhome/SonarTest">View code on GitHub &rarr;</a></p>
 </article>
