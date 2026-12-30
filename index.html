@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Richard Longley · Projects built with AI</title>
-<meta name="description" content="Five Windows and web applications built with Claude Code, an AI coding assistant.">
+<meta name="description" content="Six Windows and web applications built with Claude Code, an AI coding assistant.">
 <style>
   :root {
     --bg: #f7f6f3; --card: #ffffff; --ink: #1d1d1f; --muted: #5c5c66; --line: #e3e1dc;
@@ -47,11 +47,12 @@
 
 <header>
   <h1>Richard Longley</h1>
-  <p class="lead">Five working applications, built with an AI coding assistant</p>
+  <p class="lead">Six working applications, built with an AI coding assistant</p>
   <p>Each project below started as a written description of what was needed. I built them with
      <strong>Claude Code</strong>, an AI coding assistant: I set the requirements, made the design decisions,
      tested every feature and asked for changes until each tool did what it needed to do.</p>
-  <p>Each one solves a real problem: a website for a band, tidying music and photos, and editing designs for an embroidery machine.</p>
+  <p>Most solve an everyday problem: a website for a band, tidying music and photos, and editing designs for an embroidery machine.
+     One takes on a harder puzzle: tracking a ship by sound alone.</p>
 </header>
 
 <h2>Projects</h2>
@@ -68,6 +69,22 @@
      all edited through an admin area, in several languages. It includes video backgrounds, a page editor
      and a browser game with a shared leaderboard.</p>
   <ul class="chips"><li>C#</li><li>.NET 10</li><li>Razor Pages</li><li>Entity Framework Core</li><li>SQL Server</li><li>JavaScript</li></ul>
+</article>
+
+<article class="card">
+  <h3>Sonar Tracker</h3>
+  <p class="kind">Windows desktop app · simulation</p>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/264TPh-n7zo" title="Sonar Tracker demonstration video"
+            referrerpolicy="strict-origin-when-cross-origin"
+            loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  </div>
+  <a class="shot" href="images/sonartest.png"><img src="images/sonartest.png" width="1919" height="1029" loading="lazy"
+     alt="Sonar Tracker's radar display: the real ship's track in green with the estimated track in dashed orange close beside it, the submarine's track in blue, and the results on the right."></a>
+  <p>Works out where a ship is, and where it's heading, using only the direction its sound comes from, as a submarine
+     would. It tests itself on thousands of simulated encounters and says how confident it is in each answer. You can
+     play back each one on a radar display, or draw up your own.</p>
+  <ul class="chips"><li>C#</li><li>.NET 11</li><li>WPF</li><li>Simulation</li><li>Statistical estimation</li><li>Unit tests</li></ul>
 </article>
 
 <article class="card">
